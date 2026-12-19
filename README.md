@@ -294,7 +294,7 @@ Running **optimized neural models** on constrained hardware: quantized inference
 ### [MX-1 · C-UAS Operator Console](https://github.com/Andy-XO/C-UAS_v1.3)
 **High-altitude adaptive counter-UAS sensing**
 
-Operator console that fuses radar, EO and IR into tracks and explains every confidence figure: which sensor saw what, under which conditions, and which penalties were applied. Runs fully local with no cloud and no GPU.
+Operator console that fuses radar, EO and IR into tracks and explains every confidence figure: which sensor saw what, under which conditions, and which penalties were applied. Runs fully local with no cloud and no GPU. Current build runs on simulated sensor data.
 
 `Python` `FastAPI` `NumPy` `SciPy` `React` `TypeScript` `WebSockets`
 
