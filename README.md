@@ -24,7 +24,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/atharvauav/"><img src="https://img.shields.io/badge/LinkedIn-Connect-FF8A1F?style=for-the-badge&logo=linkedin&logoColor=F2EDE4&labelColor=1C1915" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/atharvauav/"><img src="https://raw.githubusercontent.com/Andy-XO/Andy-XO/main/assets/badges/linkedin-connect.svg" alt="LinkedIn"/></a>
   <a href="https://x.com/Atharva144012"><img src="https://img.shields.io/badge/X-Follow-FF8A1F?style=for-the-badge&logo=x&logoColor=F2EDE4&labelColor=1C1915" alt="X"/></a>
   <a href="mailto:atharvap.robotics@gmail.com"><img src="https://img.shields.io/badge/Email-Reach%20out-FF8A1F?style=for-the-badge&logo=gmail&logoColor=F2EDE4&labelColor=1C1915" alt="Email"/></a>
   <a href="https://github.com/Andy-XO"><img src="https://komarev.com/ghpvc/?username=Andy-XO&style=for-the-badge&color=FF8A1F&label=PROFILE+VIEWS&labelColor=1C1915" alt="Profile views"/></a>
@@ -166,7 +166,7 @@ Running **optimized neural models** on constrained hardware: quantized inference
   <img src="https://img.shields.io/badge/TypeScript-1C1915?style=for-the-badge&logo=typescript&logoColor=FF8A1F" alt="TypeScript"/>
   <img src="https://img.shields.io/badge/SQL-1C1915?style=for-the-badge&logo=postgresql&logoColor=FF8A1F" alt="SQL"/>
   <img src="https://img.shields.io/badge/HTML5-1C1915?style=for-the-badge&logo=html5&logoColor=FF8A1F" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-1C1915?style=for-the-badge&logo=css3&logoColor=FF8A1F" alt="CSS3"/>
+  <img src="https://raw.githubusercontent.com/Andy-XO/Andy-XO/main/assets/badges/css3.svg" alt="CSS3"/>
   <img src="https://img.shields.io/badge/Bash-1C1915?style=for-the-badge&logo=gnubash&logoColor=FF8A1F" alt="Bash"/>
 </p>
 
@@ -186,12 +186,12 @@ Running **optimized neural models** on constrained hardware: quantized inference
   <img src="https://img.shields.io/badge/OpenCV-1C1915?style=for-the-badge&logo=opencv&logoColor=FF8A1F" alt="OpenCV"/>
   <img src="https://img.shields.io/badge/YOLOv8-1C1915?style=for-the-badge&logo=ultralytics&logoColor=FF8A1F" alt="YOLOv8"/>
   <img src="https://img.shields.io/badge/Prompt%20Engineering-1C1915?style=for-the-badge" alt="Prompt Engineering"/>
-  <img src="https://img.shields.io/badge/LLMs-1C1915?style=for-the-badge&logo=openai&logoColor=FF8A1F" alt="LLMs"/>
+  <img src="https://raw.githubusercontent.com/Andy-XO/Andy-XO/main/assets/badges/llms.svg" alt="LLMs"/>
   <img src="https://img.shields.io/badge/RAG-1C1915?style=for-the-badge" alt="RAG"/>
   <img src="https://img.shields.io/badge/Embeddings-1C1915?style=for-the-badge" alt="Embeddings"/>
 </p>
 
-**Currently Learning** &nbsp;<img src="https://img.shields.io/badge/Ultralytics-3A2410?style=flat-square&logo=ultralytics&logoColor=FFB561" alt="Ultralytics"/> <img src="https://img.shields.io/badge/Ollama-3A2410?style=flat-square&logo=ollama&logoColor=FFB561" alt="Ollama"/> <img src="https://img.shields.io/badge/LangGraph-3A2410?style=flat-square&logo=langgraph&logoColor=FFB561" alt="LangGraph"/> <img src="https://img.shields.io/badge/Transformers-3A2410?style=flat-square&logo=huggingface&logoColor=FFB561" alt="Transformers"/> <img src="https://img.shields.io/badge/Vector%20DBs-3A2410?style=flat-square&logo=pinecone&logoColor=FFB561" alt="Vector Databases"/> <img src="https://img.shields.io/badge/Fine--Tuning-3A2410?style=flat-square" alt="Fine-Tuning"/> <img src="https://img.shields.io/badge/Quantized%20AI-3A2410?style=flat-square" alt="Quantized AI"/>
+**Currently Learning** &nbsp;<img src="https://img.shields.io/badge/Ultralytics-3A2410?style=flat-square&logo=ultralytics&logoColor=FFB561" alt="Ultralytics"/> <img src="https://img.shields.io/badge/Ollama-3A2410?style=flat-square&logo=ollama&logoColor=FFB561" alt="Ollama"/> <img src="https://img.shields.io/badge/LangGraph-3A2410?style=flat-square&logo=langgraph&logoColor=FFB561" alt="LangGraph"/> <img src="https://img.shields.io/badge/Transformers-3A2410?style=flat-square&logo=huggingface&logoColor=FFB561" alt="Transformers"/> <img src="https://raw.githubusercontent.com/Andy-XO/Andy-XO/main/assets/badges/vector-dbs.svg" alt="Vector Databases"/> <img src="https://img.shields.io/badge/Fine--Tuning-3A2410?style=flat-square" alt="Fine-Tuning"/> <img src="https://img.shields.io/badge/Quantized%20AI-3A2410?style=flat-square" alt="Quantized AI"/>
 
 **Research Interest** &nbsp;`Multi-Agent AI` · `Distributed AI` · `Edge AI` · `Embedded AI` · `AI Infrastructure` · `Inference Optimization`
 
@@ -237,8 +237,8 @@ Running **optimized neural models** on constrained hardware: quantized inference
 <summary><b>Cloud and DevOps</b></summary>
 <br/>
 <p>
-  <img src="https://img.shields.io/badge/AWS-1C1915?style=for-the-badge&logo=amazonwebservices&logoColor=FF8A1F" alt="AWS"/>
-  <img src="https://img.shields.io/badge/AWS%20IoT%20Core-1C1915?style=for-the-badge&logo=amazonwebservices&logoColor=FF8A1F" alt="AWS IoT Core"/>
+  <img src="https://raw.githubusercontent.com/Andy-XO/Andy-XO/main/assets/badges/aws.svg" alt="AWS"/>
+  <img src="https://raw.githubusercontent.com/Andy-XO/Andy-XO/main/assets/badges/aws-iot-core.svg" alt="AWS IoT Core"/>
   <img src="https://img.shields.io/badge/Docker-1C1915?style=for-the-badge&logo=docker&logoColor=FF8A1F" alt="Docker"/>
   <img src="https://img.shields.io/badge/GitHub%20Actions-1C1915?style=for-the-badge&logo=githubactions&logoColor=FF8A1F" alt="GitHub Actions"/>
   <img src="https://img.shields.io/badge/Cloudflare-1C1915?style=for-the-badge&logo=cloudflare&logoColor=FF8A1F" alt="Cloudflare"/>
@@ -272,10 +272,10 @@ Running **optimized neural models** on constrained hardware: quantized inference
   <img src="https://img.shields.io/badge/Git-1C1915?style=for-the-badge&logo=git&logoColor=FF8A1F" alt="Git"/>
   <img src="https://img.shields.io/badge/GitHub-1C1915?style=for-the-badge&logo=github&logoColor=FF8A1F" alt="GitHub"/>
   <img src="https://img.shields.io/badge/Linux-1C1915?style=for-the-badge&logo=linux&logoColor=FF8A1F" alt="Linux"/>
-  <img src="https://img.shields.io/badge/VS%20Code-1C1915?style=for-the-badge&logo=visualstudiocode&logoColor=FF8A1F" alt="VS Code"/>
+  <img src="https://raw.githubusercontent.com/Andy-XO/Andy-XO/main/assets/badges/vs-code.svg" alt="VS Code"/>
   <img src="https://img.shields.io/badge/Postman-1C1915?style=for-the-badge&logo=postman&logoColor=FF8A1F" alt="Postman"/>
   <img src="https://img.shields.io/badge/Figma-1C1915?style=for-the-badge&logo=figma&logoColor=FF8A1F" alt="Figma"/>
-  <img src="https://img.shields.io/badge/MATLAB-1C1915?style=for-the-badge&logo=mathworks&logoColor=FF8A1F" alt="MATLAB"/>
+  <img src="https://raw.githubusercontent.com/Andy-XO/Andy-XO/main/assets/badges/matlab.svg" alt="MATLAB"/>
   <img src="https://img.shields.io/badge/SolidWorks-1C1915?style=for-the-badge&logo=dassaultsystemes&logoColor=FF8A1F" alt="SolidWorks"/>
 </p>
 </details>
@@ -656,7 +656,7 @@ Published research at the intersection of AI and autonomy.
 </p>
 
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Andy-XO&bg_color=0E0D0B&color=B8AE9C&line=FF8A1F&point=F2EDE4&area=true&area_color=FF8A1F&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution activity graph"/>
+  <img width="95%" src="https://raw.githubusercontent.com/Andy-XO/Andy-XO/main/assets/activity.svg" alt="Contribution activity graph"/>
 </p>
 
 <img src="https://raw.githubusercontent.com/Andy-XO/Andy-XO/main/assets/divider.svg?v=3" width="100%" alt=""/>
@@ -677,7 +677,7 @@ I collaborate on **AI, robotics, autonomous systems, aerospace, and deep-tech**:
 <td valign="top" width="40%">
 
 <p>
-  <a href="https://www.linkedin.com/in/atharvauav/"><img src="https://img.shields.io/badge/LinkedIn-Atharva%20Patil-FF8A1F?style=for-the-badge&logo=linkedin&logoColor=F2EDE4&labelColor=1C1915" alt="LinkedIn"/></a><br/>
+  <a href="https://www.linkedin.com/in/atharvauav/"><img src="https://raw.githubusercontent.com/Andy-XO/Andy-XO/main/assets/badges/linkedin-name.svg" alt="LinkedIn"/></a><br/>
   <a href="mailto:atharvap.robotics@gmail.com"><img src="https://img.shields.io/badge/Email-atharvap.robotics-FF8A1F?style=for-the-badge&logo=gmail&logoColor=F2EDE4&labelColor=1C1915" alt="Email"/></a><br/>
   <a href="https://x.com/Atharva144012"><img src="https://img.shields.io/badge/X-@Atharva144012-FF8A1F?style=for-the-badge&logo=x&logoColor=F2EDE4&labelColor=1C1915" alt="X"/></a><br/>
   <a href="https://github.com/Andy-XO"><img src="https://img.shields.io/badge/GitHub-Andy--XO-FF8A1F?style=for-the-badge&logo=github&logoColor=F2EDE4&labelColor=1C1915" alt="GitHub"/></a>

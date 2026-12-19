@@ -12,11 +12,14 @@ Andy-XO/  (special profile repo, must stay Public)
 │   ├── hero-banner.svg     Animated hero: title block + quadcopter drawing
 │   ├── divider.svg         Dimension-line divider used between sections
 │   ├── footer-wave.svg     Title-block footer (name kept so old links still work)
-│   └── stats.svg           Baked stats card (auto-generated, do not edit by hand)
+│   ├── badges/             Nine badges whose icons shields.io no longer carries
+│   ├── activity.svg        Weekly contribution graph (auto-generated)
+│   └── stats.svg           Stats card (auto-generated, do not edit by hand)
 ├── scripts/
+│   ├── gen_activity.py     Builds activity.svg from the contribution calendar
 │   └── gen_stats.py        Builds stats.svg from live GitHub data
 └── .github/workflows/
-    └── stats.yml           Refreshes stats.svg twice a day (no token needed)
+    └── stats.yml           Refreshes both cards twice a day (no token needed)
 ```
 
 ## Palette
@@ -44,7 +47,7 @@ To re-skin, find and replace these hex codes across `README.md`, `assets/*.svg` 
 | Working knowledge | `badge/<Name>-1C1915?style=flat-square&logo=<logo>&logoColor=E0C9A6` |
 | Currently learning | `badge/<Name>-3A2410?style=flat-square&logo=<logo>&logoColor=FFB561` |
 
-Logo slugs come from [simple-icons](https://simpleicons.org/).
+Logo slugs come from [simple-icons](https://simpleicons.org/). Some brands (LinkedIn, AWS, OpenAI, VS Code and others) are not available there, so those badges are stored as finished SVGs in `assets/badges/`.
 
 ## Adding a project
 
@@ -69,12 +72,13 @@ Two or three sentences on what it does and why it matters.
 
 Upcoming work goes in `07 / Upcoming`; replace a `Coming soon` placeholder card, and move it into section 06 once it ships.
 
-## Stats card
+## Stats and activity cards
 
-`scripts/gen_stats.py` pulls public stats (followers, repos, stars, forks, top languages) and writes `assets/stats.svg`. The `Refresh Stats Card` workflow runs it twice a day with the built-in `GITHUB_TOKEN`. Run it by hand from the Actions tab, or locally:
+`scripts/gen_stats.py` pulls public stats (followers, repos, stars, forks, top languages) and writes `assets/stats.svg`. `scripts/gen_activity.py` does the same for the weekly contribution graph, `assets/activity.svg`. The `Refresh Stats Card` workflow runs both twice a day, and whenever the scripts change, with the built-in `GITHUB_TOKEN`. Run them by hand from the Actions tab, or locally:
 
 ```bash
 python scripts/gen_stats.py Andy-XO assets/stats.svg
+python scripts/gen_activity.py Andy-XO assets/activity.svg
 ```
 
 ## Cache busting
@@ -88,7 +92,6 @@ GitHub caches README images. After editing `hero-banner.svg`, `divider.svg` or `
 | Typing line | `readme-typing-svg.demolab.com` |
 | Badges | `img.shields.io` |
 | Streak | `github-readme-streak-stats.herokuapp.com` |
-| Activity graph | `github-readme-activity-graph.vercel.app` |
 | View counter | `komarev.com/ghpvc` |
 
 These are public services and can occasionally be slow or rate-limited; everything else is served from this repo.

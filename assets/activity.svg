@@ -1,0 +1,46 @@
+<svg viewBox="0 0 900 320" width="900" height="320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Contribution activity for Andy-XO: 37 contributions in the past year, 10 active days · weekly totals">
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0 L0 0 0 20" fill="none" stroke="#1C1A15" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="320" rx="4" fill="#0E0D0B"/>
+  <rect width="900" height="320" rx="4" fill="url(#grid)"/>
+  <rect x="8" y="8" width="884" height="304" fill="none" stroke="#3A3227" stroke-width="1.5"/>
+  <g stroke="#FF8A1F" stroke-width="2" opacity="0.6" fill="none">
+    <path d="M18 50 V18 H50"/><path d="M850 18 H882 V50"/>
+    <path d="M18 270 V302 H50"/><path d="M850 302 H882 V270"/>
+  </g>
+  <text x="40" y="52" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" letter-spacing="4" fill="#FF8A1F" font-weight="600">FIG. 13B · CONTRIBUTION ACTIVITY</text>
+  <text x="40" y="82" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="700" fill="#F2EDE4">37 contributions in the past year</text>
+  <text x="860" y="82" text-anchor="end" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#B8AE9C">10 active days · weekly totals</text>
+  <line x1="72" y1="266.0" x2="860" y2="266.0" stroke="#3A3227"/>
+  <text x="62" y="270.0" text-anchor="end" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" fill="#B8AE9C">0</text>
+  <line x1="72" y1="220.0" x2="860" y2="220.0" stroke="#3A3227"/>
+  <text x="62" y="224.0" text-anchor="end" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" fill="#B8AE9C">5</text>
+  <line x1="72" y1="174.0" x2="860" y2="174.0" stroke="#3A3227"/>
+  <text x="62" y="178.0" text-anchor="end" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" fill="#B8AE9C">10</text>
+  <line x1="72" y1="128.0" x2="860" y2="128.0" stroke="#3A3227"/>
+  <text x="62" y="132.0" text-anchor="end" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" fill="#B8AE9C">15</text>
+  <text x="103.2" y="288" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" fill="#B8AE9C">Jan</text>
+  <text x="177.6" y="288" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" fill="#B8AE9C">Feb</text>
+  <path d="M177.6 266 V233.2 q0 -4.0 4.0 -4.0 H185.4 q4.0 0 4.0 4.0 V266 Z" fill="#FF8A1F"/>
+  <text x="237.0" y="288" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" fill="#B8AE9C">Mar</text>
+  <text x="296.5" y="288" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" fill="#B8AE9C">Apr</text>
+  <text x="356.0" y="288" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" fill="#B8AE9C">May</text>
+  <path d="M356.0 266 V224.0 q0 -4.0 4.0 -4.0 H363.9 q4.0 0 4.0 4.0 V266 Z" fill="#FF8A1F"/>
+  <text x="430.3" y="288" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" fill="#B8AE9C">Jun</text>
+  <text x="489.8" y="288" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" fill="#B8AE9C">Jul</text>
+  <path d="M489.8 266 V168.8 q0 -4.0 4.0 -4.0 H497.7 q4.0 0 4.0 4.0 V266 Z" fill="#FF8A1F"/>
+  <text x="495.7" y="157.8" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="700" fill="#F2EDE4">11</text>
+  <path d="M504.7 266 V214.8 q0 -4.0 4.0 -4.0 H512.5 q4.0 0 4.0 4.0 V266 Z" fill="#FF8A1F"/>
+  <text x="549.3" y="288" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" fill="#B8AE9C">Aug</text>
+  <text x="623.6" y="288" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" fill="#B8AE9C">Sep</text>
+  <path d="M638.5 266 V242.4 q0 -4.0 4.0 -4.0 H646.3 q4.0 0 4.0 4.0 V266 Z" fill="#FF8A1F"/>
+  <text x="683.1" y="288" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" fill="#B8AE9C">Oct</text>
+  <path d="M683.1 266 V260.8 q0 -4.0 4.0 -4.0 H691.0 q4.0 0 4.0 4.0 V266 Z" fill="#FF8A1F"/>
+  <path d="M742.6 266 V251.6 q0 -4.0 4.0 -4.0 H750.4 q4.0 0 4.0 4.0 V266 Z" fill="#FF8A1F"/>
+  <text x="757.4" y="288" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" fill="#B8AE9C">Nov</text>
+  <text x="816.9" y="288" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" fill="#B8AE9C">Dec</text>
+  <path d="M846.6 266 V224.0 q0 -4.0 4.0 -4.0 H854.5 q4.0 0 4.0 4.0 V266 Z" fill="#FF8A1F"/>
+</svg>
