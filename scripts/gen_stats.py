@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Generate a premium, cyan/electric-blue GitHub stats card as a self-contained SVG.
+Generate an Amber Blueprint GitHub stats card as a self-contained SVG.
 
 - Pulls PUBLIC data from the GitHub REST API (followers, repos, stars, forks,
   aggregated top languages).
@@ -24,20 +24,21 @@ import urllib.error
 
 API = "https://api.github.com"
 
-# Theme, must match the profile (cyan / electric blue on space-black).
-BG = "#05070D"
-GRID = "#12243B"
-CARD = "#0A0F1C"
-CARD_STROKE = "#16324B"
-CYAN = "#00D9FF"
-BLUE = "#33A1FF"
-INDIGO = "#6E7BFF"
-TEXT = "#F4FAFF"
-MUTED = "#9FB4C7"
-SUBTLE = "#5FC9F8"
+# Theme, must match the profile (Amber Blueprint: amber on graphite).
+BG = "#0E0D0B"
+GRID = "#1C1A15"
+CARD = "#14120F"
+CARD_STROKE = "#3A3227"
+CYAN = "#FF8A1F"      # primary accent (amber). Names kept so the layout code is unchanged.
+BLUE = "#FFB561"      # soft amber
+INDIGO = "#E0C9A6"    # sand
+TEXT = "#F2EDE4"
+MUTED = "#B8AE9C"
+SUBTLE = "#FF8A1F"
+MONO = "'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace"
 
-# Language bar palette, theme-aligned shades (cyan → indigo → soft accents).
-LANG_PALETTE = ["#00D9FF", "#33A1FF", "#6E7BFF", "#3FCF8E", "#FFD21E", "#FF6F61", "#A78BFA"]
+# Language bar palette, warm blueprint shades (amber, sand, rust, neutrals).
+LANG_PALETTE = ["#FF8A1F", "#FFB561", "#E0C9A6", "#C2593A", "#8C8170", "#F2EDE4", "#5E554A"]
 
 
 def api_get(path, token):
@@ -123,21 +124,22 @@ def build_svg(user, stats, langs):
       <stop offset="0%" stop-color="{CYAN}"/><stop offset="50%" stop-color="{BLUE}"/><stop offset="100%" stop-color="{INDIGO}"/>
     </linearGradient>
     <radialGradient id="glow" cx="50%" cy="0%" r="80%">
-      <stop offset="0%" stop-color="{CYAN}" stop-opacity="0.16"/><stop offset="100%" stop-color="{CYAN}" stop-opacity="0"/>
+      <stop offset="0%" stop-color="{CYAN}" stop-opacity="0.08"/><stop offset="100%" stop-color="{CYAN}" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M36 0 L0 0 0 36" fill="none" stroke="{GRID}" stroke-width="1"/>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0 L0 0 0 20" fill="none" stroke="{GRID}" stroke-width="1"/>
     </pattern>
   </defs>
-  <rect width="{W}" height="{H}" rx="16" fill="{BG}"/>
-  <rect width="{W}" height="{H}" rx="16" fill="url(#grid)" opacity="0.5"/>
+  <rect width="{W}" height="{H}" rx="4" fill="{BG}"/>
+  <rect width="{W}" height="{H}" rx="4" fill="url(#grid)"/>
+  <rect x="8" y="8" width="{W-16}" height="{H-16}" fill="none" stroke="{CARD_STROKE}" stroke-width="1.5"/>
   <rect width="{W}" height="160" fill="url(#glow)"/>
   <g stroke="{CYAN}" stroke-width="2" opacity="0.6" fill="none">
     <path d="M18 18 H50 M18 18 V50"/><path d="M{W-18} 18 H{W-50} M{W-18} 18 V50"/>
     <path d="M18 {H-18} H50 M18 {H-18} V{H-50}"/><path d="M{W-18} {H-18} H{W-50} M{W-18} {H-18} V{H-50}"/>
   </g>
 
-  <text x="40" y="52" font-family="'Segoe UI',Arial,sans-serif" font-size="13" letter-spacing="5" fill="{SUBTLE}" font-weight="600">GITHUB ANALYTICS</text>
+  <text x="40" y="52" font-family="{MONO}" font-size="12" letter-spacing="4" fill="{SUBTLE}" font-weight="600">FIG. 13 · GITHUB ANALYTICS</text>
   <text x="40" y="80" font-family="'Segoe UI',Arial,sans-serif" font-size="24" font-weight="800" fill="{TEXT}">@{esc(user)}</text>
   <rect x="40" y="92" width="120" height="3" rx="1.5" fill="url(#acc)"/>
 ''']
@@ -147,10 +149,10 @@ def build_svg(user, stats, langs):
     for i, (label, value) in enumerate(tiles):
         x = x0 + i * (tile_w + gap)
         parts.append(f'''  <g>
-    <rect x="{x}" y="{y0}" width="{tile_w}" height="{tile_h}" rx="12" fill="{CARD}" stroke="{CARD_STROKE}" stroke-width="1"/>
-    <rect x="{x}" y="{y0}" width="4" height="{tile_h}" rx="2" fill="url(#acc)"/>
+    <rect x="{x}" y="{y0}" width="{tile_w}" height="{tile_h}" rx="2" fill="{CARD}" stroke="{CARD_STROKE}" stroke-width="1"/>
+    <rect x="{x}" y="{y0}" width="3" height="{tile_h}" fill="url(#acc)"/>
     <text x="{x+22}" y="{y0+46}" font-family="'Segoe UI',Arial,sans-serif" font-size="34" font-weight="800" fill="{TEXT}">{esc(value)}</text>
-    <text x="{x+22}" y="{y0+72}" font-family="'Segoe UI',Arial,sans-serif" font-size="11" letter-spacing="2" fill="{MUTED}" font-weight="600">{label}</text>
+    <text x="{x+22}" y="{y0+72}" font-family="{MONO}" font-size="10" letter-spacing="2" fill="{MUTED}" font-weight="600">{label}</text>
   </g>
 ''')
 
@@ -158,7 +160,7 @@ def build_svg(user, stats, langs):
     bar_y = 250
     bar_x = 40
     bar_w = W - 80
-    parts.append(f'  <text x="{bar_x}" y="{bar_y-14}" font-family="\'Segoe UI\',Arial,sans-serif" font-size="12" letter-spacing="3" fill="{SUBTLE}" font-weight="600">MOST USED LANGUAGES</text>\n')
+    parts.append(f'  <text x="{bar_x}" y="{bar_y-14}" font-family="{MONO}" font-size="11" letter-spacing="3" fill="{SUBTLE}" font-weight="600">MOST USED LANGUAGES</text>\n')
 
     tops = top_languages(langs)
     if tops:

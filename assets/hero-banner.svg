@@ -1,97 +1,182 @@
-<svg viewBox="0 0 1200 320" width="1200" height="320" xmlns="http://www.w3.org/2000/svg" fill="none" role="img" aria-label="Atharva Patil, AI and Robotics Engineer">
+<svg viewBox="0 0 1200 400" width="1200" height="400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Atharva Patil. AI, Robotics and Autonomous Systems. Engineering drawing of a quadcopter.">
+  <!--
+    HERO BANNER · Amber Blueprint
+    Palette: graphite #0E0D0B · amber #FF8A1F · soft amber #FFB561
+             line #3A3227 · text #F2EDE4 · muted #B8AE9C · dim #7A7060
+    Animations are SMIL, which GitHub renders inside <img>.
+  -->
   <defs>
-    <!-- Background gradient -->
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#05070D"/>
-      <stop offset="55%" stop-color="#0A0F1C"/>
-      <stop offset="100%" stop-color="#060B16"/>
-    </linearGradient>
-    <!-- Accent gradient -->
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#00D9FF"/>
-      <stop offset="50%" stop-color="#33A1FF"/>
-      <stop offset="100%" stop-color="#6E7BFF"/>
-    </linearGradient>
-    <linearGradient id="accentSoft" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#00D9FF" stop-opacity="0.0"/>
-      <stop offset="50%" stop-color="#00D9FF" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#6E7BFF" stop-opacity="0.0"/>
-    </linearGradient>
-    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#00D9FF" stop-opacity="0.30"/>
-      <stop offset="100%" stop-color="#00D9FF" stop-opacity="0"/>
-    </radialGradient>
-    <!-- Grid pattern -->
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0 L0 0 0 40" fill="none" stroke="#12243B" stroke-width="1"/>
+    <pattern id="minor" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0 L0 0 0 20" fill="none" stroke="#1C1A15" stroke-width="1"/>
     </pattern>
-    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="6"/>
-    </filter>
+    <pattern id="major" width="100" height="100" patternUnits="userSpaceOnUse">
+      <rect width="100" height="100" fill="url(#minor)"/>
+      <path d="M100 0 L0 0 0 100" fill="none" stroke="#28241D" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="amber" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF8A1F"/>
+      <stop offset="100%" stop-color="#FFB561"/>
+    </linearGradient>
+    <radialGradient id="warm" cx="78%" cy="52%" r="45%">
+      <stop offset="0%" stop-color="#FF8A1F" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#FF8A1F" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#B8AE9C"/>
+    </marker>
   </defs>
 
-  <!-- Base -->
-  <rect width="1200" height="320" fill="url(#bg)"/>
-  <rect width="1200" height="320" fill="url(#grid)" opacity="0.5"/>
+  <!-- sheet -->
+  <rect width="1200" height="400" fill="#0E0D0B"/>
+  <rect width="1200" height="400" fill="url(#major)"/>
+  <rect width="1200" height="400" fill="url(#warm)"/>
+  <rect x="14" y="14" width="1172" height="372" fill="none" stroke="#3A3227" stroke-width="2"/>
+  <rect x="22" y="22" width="1156" height="356" fill="none" stroke="#2A251E" stroke-width="1"/>
 
-  <!-- Ambient glows -->
-  <circle cx="180" cy="80" r="220" fill="url(#glow)">
-    <animate attributeName="cy" values="80;120;80" dur="9s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="1040" cy="260" r="240" fill="url(#glow)">
-    <animate attributeName="cy" values="260;220;260" dur="11s" repeatCount="indefinite"/>
-  </circle>
+  <!-- registration marks -->
+  <g stroke="#FF8A1F" stroke-width="2" fill="none" opacity="0.85">
+    <path d="M22 44 V22 H44"/><path d="M1156 22 H1178 V44"/>
+    <path d="M22 356 V378 H44"/><path d="M1156 378 H1178 V356"/>
+  </g>
 
-  <!-- Orbital ring system (autonomous / aerospace motif) -->
-  <g transform="translate(1010 160)" opacity="0.55">
-    <ellipse rx="120" ry="46" fill="none" stroke="url(#accent)" stroke-width="1.2" opacity="0.5">
-      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="24s" repeatCount="indefinite"/>
-    </ellipse>
-    <ellipse rx="120" ry="46" fill="none" stroke="url(#accent)" stroke-width="1.2" opacity="0.35" transform="rotate(60)">
-      <animateTransform attributeName="transform" type="rotate" from="60" to="420" dur="30s" repeatCount="indefinite"/>
-    </ellipse>
-    <ellipse rx="120" ry="46" fill="none" stroke="url(#accent)" stroke-width="1.2" opacity="0.25" transform="rotate(120)">
-      <animateTransform attributeName="transform" type="rotate" from="120" to="480" dur="36s" repeatCount="indefinite"/>
-    </ellipse>
-    <!-- Orbiting node -->
-    <g>
-      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="24s" repeatCount="indefinite"/>
-      <circle cx="120" cy="0" r="4" fill="#00D9FF">
-        <animate attributeName="r" values="3;5;3" dur="2.4s" repeatCount="indefinite"/>
-      </circle>
-    </g>
-    <circle r="9" fill="#00D9FF" opacity="0.9"/>
-    <circle r="20" fill="none" stroke="#00D9FF" stroke-width="1" opacity="0.4">
-      <animate attributeName="r" values="14;30;14" dur="4s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.5;0;0.5" dur="4s" repeatCount="indefinite"/>
+  <!-- ═════════════ LEFT: identity ═════════════ -->
+  <text x="64" y="84" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13" letter-spacing="3" fill="#FF8A1F" font-weight="600">DWG NO. AX-01 · REV C · ENGINEER PORTFOLIO</text>
+
+  <text x="62" y="164" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="66" font-weight="800" letter-spacing="1" fill="#F2EDE4">ATHARVA PATIL</text>
+
+  <rect x="64" y="184" height="4" rx="2" fill="url(#amber)" width="160">
+    <animate attributeName="width" values="0;160;160" keyTimes="0;0.35;1" dur="4s" repeatCount="1" fill="freeze"/>
+  </rect>
+  <rect x="232" y="184" width="10" height="4" rx="2" fill="#FF8A1F" opacity="0.5"/>
+  <rect x="250" y="184" width="4" height="4" rx="2" fill="#FF8A1F" opacity="0.3"/>
+
+  <text x="64" y="228" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="19" letter-spacing="4" fill="#B8AE9C" font-weight="600">AI  ·  ROBOTICS  ·  AUTONOMOUS SYSTEMS</text>
+  <text x="64" y="260" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" fill="#7A7060">Perception, flight control and edge inference, engineered for the real world.</text>
+
+  <!-- title block -->
+  <g font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace">
+    <rect x="64" y="292" width="560" height="62" fill="#14120F" stroke="#3A3227" stroke-width="1"/>
+    <line x1="250" y1="292" x2="250" y2="354" stroke="#3A3227"/>
+    <line x1="420" y1="292" x2="420" y2="354" stroke="#3A3227"/>
+    <text x="78" y="313" font-size="10" letter-spacing="2" fill="#7A7060">FIELD</text>
+    <text x="78" y="338" font-size="14" fill="#F2EDE4">Autonomy · Edge AI</text>
+    <text x="264" y="313" font-size="10" letter-spacing="2" fill="#7A7060">BASE</text>
+    <text x="264" y="338" font-size="14" fill="#F2EDE4">Pune, India</text>
+    <text x="434" y="313" font-size="10" letter-spacing="2" fill="#7A7060">STATUS</text>
+    <circle cx="440" cy="333" r="5" fill="#FF8A1F">
+      <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/>
     </circle>
+    <text x="454" y="338" font-size="14" fill="#FFB561">Building</text>
   </g>
 
-  <!-- Telemetry pulse line -->
-  <polyline points="40,250 120,250 150,210 180,290 215,230 250,250 1000,250"
-            fill="none" stroke="url(#accentSoft)" stroke-width="2" opacity="0.6">
-    <animate attributeName="opacity" values="0.25;0.7;0.25" dur="3.5s" repeatCount="indefinite"/>
-  </polyline>
+  <!-- ═════════════ RIGHT: quadcopter, top view ═════════════ -->
+  <!-- centre (930,210) · rotor offsets ±110 / ±92 · rotor r=50 -->
 
-  <!-- Text block -->
-  <g transform="translate(64 118)">
-    <text x="0" y="0" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" letter-spacing="6" fill="#5FC9F8" font-weight="600">BUILDING INTELLIGENT AUTONOMOUS SYSTEMS</text>
-    <text x="0" y="58" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="62" font-weight="800" fill="#F4FAFF">Atharva Patil</text>
-    <text x="2" y="58" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="62" font-weight="800" fill="url(#accent)" opacity="0.0">
-      Atharva Patil
-      <animate attributeName="opacity" values="0;0.9;0" dur="6s" repeatCount="indefinite"/>
-    </text>
-    <text x="0" y="98" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="500" fill="#9FB4C7">AI · Robotics · Autonomous Systems · Aerospace · Embedded Intelligence</text>
-    <rect x="0" y="118" width="0" height="3" rx="1.5" fill="url(#accent)">
-      <animate attributeName="width" values="0;520;520" dur="2.4s" fill="freeze" repeatCount="1"/>
-    </rect>
+  <!-- perception pulse -->
+  <circle cx="930" cy="210" r="20" fill="none" stroke="#FF8A1F" stroke-width="1.5">
+    <animate attributeName="r" values="20;175" dur="3.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.55;0" dur="3.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="930" cy="210" r="20" fill="none" stroke="#FF8A1F" stroke-width="1">
+    <animate attributeName="r" values="20;175" dur="3.2s" begin="1.6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.4;0" dur="3.2s" begin="1.6s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- centre lines -->
+  <g stroke="#3A3227" stroke-width="1" stroke-dasharray="14 4 2 4">
+    <line x1="740" y1="210" x2="1110" y2="210"/>
+    <line x1="930" y1="62" x2="930" y2="358"/>
   </g>
 
-  <!-- Corner brackets (mission-control framing) -->
-  <g stroke="#00D9FF" stroke-width="2" opacity="0.7" fill="none">
-    <path d="M24 24 H64 M24 24 V64"/>
-    <path d="M1176 24 H1136 M1176 24 V64"/>
-    <path d="M24 296 H64 M24 296 V256"/>
-    <path d="M1176 296 H1136 M1176 296 V256"/>
+  <!-- arms -->
+  <g stroke="#B8AE9C" stroke-width="2.5" stroke-linecap="round">
+    <line x1="905" y1="190" x2="820" y2="118"/>
+    <line x1="955" y1="190" x2="1040" y2="118"/>
+    <line x1="905" y1="230" x2="820" y2="302"/>
+    <line x1="955" y1="230" x2="1040" y2="302"/>
   </g>
+
+  <!-- rotors -->
+  <g fill="none">
+    <g>
+      <circle cx="820" cy="118" r="50" stroke="#FF8A1F" stroke-width="1.5" stroke-dasharray="5 7">
+        <animateTransform attributeName="transform" type="rotate" from="0 820 118" to="360 820 118" dur="6s" repeatCount="indefinite"/>
+      </circle>
+      <g stroke="#FFB561" stroke-width="3" stroke-linecap="round" opacity="0.8">
+        <line x1="780" y1="118" x2="860" y2="118"/>
+        <animateTransform attributeName="transform" type="rotate" from="0 820 118" to="360 820 118" dur="0.5s" repeatCount="indefinite"/>
+      </g>
+      <circle cx="820" cy="118" r="7" stroke="#F2EDE4" stroke-width="2" fill="#0E0D0B"/>
+    </g>
+    <g>
+      <circle cx="1040" cy="118" r="50" stroke="#FF8A1F" stroke-width="1.5" stroke-dasharray="5 7">
+        <animateTransform attributeName="transform" type="rotate" from="360 1040 118" to="0 1040 118" dur="6s" repeatCount="indefinite"/>
+      </circle>
+      <g stroke="#FFB561" stroke-width="3" stroke-linecap="round" opacity="0.8">
+        <line x1="1000" y1="118" x2="1080" y2="118"/>
+        <animateTransform attributeName="transform" type="rotate" from="360 1040 118" to="0 1040 118" dur="0.5s" repeatCount="indefinite"/>
+      </g>
+      <circle cx="1040" cy="118" r="7" stroke="#F2EDE4" stroke-width="2" fill="#0E0D0B"/>
+    </g>
+    <g>
+      <circle cx="820" cy="302" r="50" stroke="#FF8A1F" stroke-width="1.5" stroke-dasharray="5 7">
+        <animateTransform attributeName="transform" type="rotate" from="360 820 302" to="0 820 302" dur="6s" repeatCount="indefinite"/>
+      </circle>
+      <g stroke="#FFB561" stroke-width="3" stroke-linecap="round" opacity="0.8">
+        <line x1="780" y1="302" x2="860" y2="302"/>
+        <animateTransform attributeName="transform" type="rotate" from="360 820 302" to="0 820 302" dur="0.5s" repeatCount="indefinite"/>
+      </g>
+      <circle cx="820" cy="302" r="7" stroke="#F2EDE4" stroke-width="2" fill="#0E0D0B"/>
+    </g>
+    <g>
+      <circle cx="1040" cy="302" r="50" stroke="#FF8A1F" stroke-width="1.5" stroke-dasharray="5 7">
+        <animateTransform attributeName="transform" type="rotate" from="0 1040 302" to="360 1040 302" dur="6s" repeatCount="indefinite"/>
+      </circle>
+      <g stroke="#FFB561" stroke-width="3" stroke-linecap="round" opacity="0.8">
+        <line x1="1000" y1="302" x2="1080" y2="302"/>
+        <animateTransform attributeName="transform" type="rotate" from="0 1040 302" to="360 1040 302" dur="0.5s" repeatCount="indefinite"/>
+      </g>
+      <circle cx="1040" cy="302" r="7" stroke="#F2EDE4" stroke-width="2" fill="#0E0D0B"/>
+    </g>
+  </g>
+
+  <!-- body -->
+  <rect x="895" y="178" width="70" height="64" rx="10" fill="#14120F" stroke="#F2EDE4" stroke-width="2"/>
+  <rect x="907" y="190" width="46" height="40" rx="5" fill="none" stroke="#3A3227" stroke-width="1"/>
+  <circle cx="930" cy="210" r="9" fill="none" stroke="#FF8A1F" stroke-width="2"/>
+  <circle cx="930" cy="210" r="3" fill="#FF8A1F">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.2s" repeatCount="indefinite"/>
+  </circle>
+  <path d="M922 172 L930 160 L938 172" fill="none" stroke="#FF8A1F" stroke-width="2" stroke-linejoin="round"/>
+
+  <!-- dimension: overall width -->
+  <g stroke="#7A7060" stroke-width="1">
+    <line x1="770" y1="62" x2="770" y2="40"/>
+    <line x1="1090" y1="62" x2="1090" y2="40"/>
+  </g>
+  <line x1="772" y1="48" x2="1088" y2="48" stroke="#B8AE9C" stroke-width="1" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <rect x="908" y="39" width="44" height="18" fill="#0E0D0B"/>
+  <text x="930" y="52" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="12" fill="#F2EDE4">320</text>
+
+  <!-- dimension: overall depth -->
+  <g stroke="#7A7060" stroke-width="1">
+    <line x1="1096" y1="68" x2="1140" y2="68"/>
+    <line x1="1096" y1="352" x2="1140" y2="352"/>
+  </g>
+  <line x1="1132" y1="70" x2="1132" y2="350" stroke="#B8AE9C" stroke-width="1" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <rect x="1123" y="188" width="18" height="44" fill="#0E0D0B"/>
+  <text x="1137" y="210" text-anchor="middle" transform="rotate(-90 1137 210)" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="12" fill="#F2EDE4">284</text>
+
+  <!-- callouts -->
+  <g font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="11" letter-spacing="1.5">
+    <polyline points="922,204 885,188 690,188" fill="none" stroke="#FF8A1F" stroke-width="1"/>
+    <circle cx="922" cy="204" r="2.5" fill="#FF8A1F"/>
+    <text x="690" y="181" fill="#FFB561">A · EO/IR PERCEPTION</text>
+    <polyline points="908,234 885,232 690,232" fill="none" stroke="#FF8A1F" stroke-width="1"/>
+    <circle cx="908" cy="234" r="2.5" fill="#FF8A1F"/>
+    <text x="690" y="248" fill="#FFB561">B · FLIGHT CONTROLLER</text>
+  </g>
+
+  <!-- sheet note -->
+  <text x="1170" y="372" text-anchor="end" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="10" letter-spacing="2" fill="#7A7060">SCALE 1:1 · UNITS MM · SHEET 01</text>
 </svg>

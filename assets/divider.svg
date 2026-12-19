@@ -1,0 +1,17 @@
+<svg viewBox="0 0 1200 24" width="1200" height="24" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="section divider">
+  <!-- DIVIDER · Amber Blueprint dimension line -->
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#7A7060"/>
+    </marker>
+  </defs>
+  <line x1="4" y1="4" x2="4" y2="20" stroke="#3A3227" stroke-width="1"/>
+  <line x1="1196" y1="4" x2="1196" y2="20" stroke="#3A3227" stroke-width="1"/>
+  <line x1="6" y1="12" x2="1194" y2="12" stroke="#3A3227" stroke-width="1" marker-start="url(#a)" marker-end="url(#a)"/>
+  <g fill="#0E0D0B" stroke="#FF8A1F" stroke-width="1.5">
+    <rect x="593" y="5" width="14" height="14" transform="rotate(45 600 12)"/>
+  </g>
+  <circle cx="600" cy="12" r="2.5" fill="#FF8A1F">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+</svg>
