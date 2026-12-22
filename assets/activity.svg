@@ -1,4 +1,4 @@
-<svg viewBox="0 0 900 320" width="900" height="320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Contribution activity for Andy-XO: 44 contributions in the past year, 11 active days · weekly totals">
+<svg viewBox="0 0 900 320" width="900" height="320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Contribution activity for Andy-XO: 46 contributions in the past year, 12 active days · weekly totals">
   <defs>
     <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
       <path d="M20 0 L0 0 0 20" fill="none" stroke="#1C1A15" stroke-width="1"/>
@@ -12,8 +12,8 @@
     <path d="M18 270 V302 H50"/><path d="M850 302 H882 V270"/>
   </g>
   <text x="40" y="52" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" letter-spacing="4" fill="#FF8A1F" font-weight="600">FIG. 13B · CONTRIBUTION ACTIVITY</text>
-  <text x="40" y="82" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="700" fill="#F2EDE4">44 contributions in the past year</text>
-  <text x="860" y="82" text-anchor="end" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#B8AE9C">11 active days · weekly totals</text>
+  <text x="40" y="82" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="700" fill="#F2EDE4">46 contributions in the past year</text>
+  <text x="860" y="82" text-anchor="end" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#B8AE9C">12 active days · weekly totals</text>
   <line x1="72" y1="266.0" x2="860" y2="266.0" stroke="#3A3227"/>
   <text x="62" y="270.0" text-anchor="end" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" fill="#B8AE9C">0</text>
   <line x1="72" y1="220.0" x2="860" y2="220.0" stroke="#3A3227"/>
@@ -43,5 +43,5 @@
   <text x="742.6" y="288" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" fill="#B8AE9C">Nov</text>
   <text x="802.0" y="288" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" fill="#B8AE9C">Dec</text>
   <path d="M831.8 266 V214.8 q0 -4.0 4.0 -4.0 H839.6 q4.0 0 4.0 4.0 V266 Z" fill="#FF8A1F"/>
-  <path d="M846.6 266 V214.8 q0 -4.0 4.0 -4.0 H854.5 q4.0 0 4.0 4.0 V266 Z" fill="#FF8A1F"/>
+  <path d="M846.6 266 V196.4 q0 -4.0 4.0 -4.0 H854.5 q4.0 0 4.0 4.0 V266 Z" fill="#FF8A1F"/>
 </svg>

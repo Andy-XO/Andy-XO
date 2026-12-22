@@ -31,7 +31,7 @@
   <g>
     <rect x="254" y="116" width="196" height="96" rx="2" fill="#14120F" stroke="#3A3227" stroke-width="1"/>
     <rect x="254" y="116" width="3" height="96" fill="url(#acc)"/>
-    <text x="276" y="162" font-family="'Segoe UI',Arial,sans-serif" font-size="34" font-weight="800" fill="#F2EDE4">7</text>
+    <text x="276" y="162" font-family="'Segoe UI',Arial,sans-serif" font-size="34" font-weight="800" fill="#F2EDE4">8</text>
     <text x="276" y="188" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="10" letter-spacing="2" fill="#B8AE9C" font-weight="600">PUBLIC REPOS</text>
   </g>
   <g>
@@ -49,26 +49,26 @@
   <text x="40" y="236" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" letter-spacing="3" fill="#FF8A1F" font-weight="600">MOST USED LANGUAGES</text>
   <clipPath id="barclip"><rect x="40" y="250" width="820" height="16" rx="8"/></clipPath>
   <g clip-path="url(#barclip)">
-    <rect x="40.0" y="250" width="280.5" height="16" fill="#FF8A1F"/>
-    <rect x="320.5" y="250" width="202.0" height="16" fill="#FFB561"/>
-    <rect x="522.5" y="250" width="187.0" height="16" fill="#E0C9A6"/>
-    <rect x="709.6" y="250" width="129.1" height="16" fill="#C2593A"/>
-    <rect x="838.7" y="250" width="19.7" height="16" fill="#8C8170"/>
-    <rect x="858.4" y="250" width="2.0" height="16" fill="#F2EDE4"/>
+    <rect x="40.0" y="250" width="305.8" height="16" fill="#FF8A1F"/>
+    <rect x="345.8" y="250" width="176.6" height="16" fill="#FFB561"/>
+    <rect x="522.4" y="250" width="163.6" height="16" fill="#E0C9A6"/>
+    <rect x="686.0" y="250" width="153.6" height="16" fill="#C2593A"/>
+    <rect x="839.7" y="250" width="18.1" height="16" fill="#8C8170"/>
+    <rect x="857.8" y="250" width="2.2" height="16" fill="#F2EDE4"/>
     <rect x="40" y="250" width="820" height="16" fill="none"/>
   </g>
   <circle cx="46" cy="292" r="6" fill="#FF8A1F"/>
-  <text x="60" y="296" font-family="'Segoe UI',Arial,sans-serif" font-size="13" fill="#B8AE9C">Python 34.2%</text>
+  <text x="60" y="296" font-family="'Segoe UI',Arial,sans-serif" font-size="13" fill="#B8AE9C">Python 37.3%</text>
   <circle cx="165.2" cy="292" r="6" fill="#FFB561"/>
-  <text x="179.2" y="296" font-family="'Segoe UI',Arial,sans-serif" font-size="13" fill="#B8AE9C">HTML 24.6%</text>
+  <text x="179.2" y="296" font-family="'Segoe UI',Arial,sans-serif" font-size="13" fill="#B8AE9C">HTML 21.5%</text>
   <circle cx="269.2" cy="292" r="6" fill="#E0C9A6"/>
-  <text x="283.2" y="296" font-family="'Segoe UI',Arial,sans-serif" font-size="13" fill="#B8AE9C">JavaScript 22.8%</text>
+  <text x="283.2" y="296" font-family="'Segoe UI',Arial,sans-serif" font-size="13" fill="#B8AE9C">JavaScript 20.0%</text>
   <circle cx="418.79999999999995" cy="292" r="6" fill="#C2593A"/>
-  <text x="432.79999999999995" y="296" font-family="'Segoe UI',Arial,sans-serif" font-size="13" fill="#B8AE9C">TypeScript 15.7%</text>
+  <text x="432.79999999999995" y="296" font-family="'Segoe UI',Arial,sans-serif" font-size="13" fill="#B8AE9C">TypeScript 18.7%</text>
   <circle cx="568.4" cy="292" r="6" fill="#8C8170"/>
-  <text x="582.4" y="296" font-family="'Segoe UI',Arial,sans-serif" font-size="13" fill="#B8AE9C">CSS 2.4%</text>
+  <text x="582.4" y="296" font-family="'Segoe UI',Arial,sans-serif" font-size="13" fill="#B8AE9C">CSS 2.2%</text>
   <circle cx="657.1999999999999" cy="292" r="6" fill="#F2EDE4"/>
-  <text x="671.1999999999999" y="296" font-family="'Segoe UI',Arial,sans-serif" font-size="13" fill="#B8AE9C">Dockerfile 0.2%</text>
+  <text x="671.1999999999999" y="296" font-family="'Segoe UI',Arial,sans-serif" font-size="13" fill="#B8AE9C">Dockerfile 0.3%</text>
   <line x1="40" y1="324" x2="860" y2="324" stroke="#1C1A15" stroke-width="1"/>
   <circle cx="40" cy="324" r="3.5" fill="#FF8A1F">
     <animate attributeName="cx" values="40;860;40" dur="6s" repeatCount="indefinite"/>
